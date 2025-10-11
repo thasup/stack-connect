@@ -109,13 +109,14 @@ export default function SoundsFishyGeneratorPage() {
   useEffect(() => {
     if (selectedCategory) {
       setIsLoading(true);
+      const seed = Math.random().toString(36).substring(2, 8);
       fetch(`${process.env.NEXT_PUBLIC_AI_ENDPOINT}/sounds-fishy`, {
         method: "POST",
         headers: {
           "Content-Type": "application/x-www-form-urlencoded"
         },
         body: new URLSearchParams({
-          category: selectedCategory,
+          category: `${seed} ${selectedCategory}`,
           lang: language
         })
       })
