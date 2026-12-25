@@ -113,12 +113,18 @@ export default function AppAppBar() {
                   </IconButton>
                 </Box>
 
-                <MenuItem>Features</MenuItem>
-                <MenuItem>Testimonials</MenuItem>
-                <MenuItem>Highlights</MenuItem>
-                <MenuItem>Pricing</MenuItem>
-                <MenuItem>FAQ</MenuItem>
-                <MenuItem>Blog</MenuItem>
+                <MenuItem component="a" href="/#features" onClick={toggleDrawer(false)}>
+                  Features
+                </MenuItem>
+                <MenuItem component="a" href="/#highlights" onClick={toggleDrawer(false)}>
+                  Highlights
+                </MenuItem>
+                <MenuItem component="a" href="/#pricing" onClick={toggleDrawer(false)}>
+                  Pricing
+                </MenuItem>
+                <MenuItem component="a" href="/#faq" onClick={toggleDrawer(false)}>
+                  FAQ
+                </MenuItem>
                 <Divider sx={{ my: 3 }} />
                 <MenuItem>
                   <Button color="primary" variant="contained" fullWidth>
