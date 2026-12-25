@@ -69,9 +69,6 @@ export default function Footer() {
           <Link color="text.secondary" variant="body2" href="/#highlights">
             Highlights
           </Link>
-          <Link color="text.secondary" variant="body2" href="/#pricing">
-            Pricing
-          </Link>
           <Link color="text.secondary" variant="body2" href="/#faq">
             FAQs
           </Link>

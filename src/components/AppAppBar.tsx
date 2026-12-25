@@ -119,9 +119,6 @@ export default function AppAppBar() {
                 <MenuItem component="a" href="/#highlights" onClick={toggleDrawer(false)}>
                   Highlights
                 </MenuItem>
-                <MenuItem component="a" href="/#pricing" onClick={toggleDrawer(false)}>
-                  Pricing
-                </MenuItem>
                 <MenuItem component="a" href="/#faq" onClick={toggleDrawer(false)}>
                   FAQ
                 </MenuItem>
